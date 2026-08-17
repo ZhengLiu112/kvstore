@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# generated from kvstore/proto/kv.proto via `make proto`
+kvstore/proto/kv_pb2.py
+kvstore/proto/kv_pb2_grpc.py

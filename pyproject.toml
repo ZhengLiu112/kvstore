@@ -1,0 +1,8 @@
+[project]
+name = "kvstore"
+version = "0.1.0"
+description = "Distributed key-value store with consistent hashing, quorum replication, and vector clocks"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
